@@ -124,10 +124,11 @@
             <div class="col-md-6">
                 <div class="card content-card h-100">
                     <div class="card-body">
-                        <h5 class="card-title"><i class="fas fa-info-circle text-primary me-2"></i>Sobre o Sistema</h5>
+                        <h5 class="card-title"><i class="fas fa-info-circle text-primary me-2"></i>Sobre a plataforma</h5>
                         <p class="card-text">
                             Esta plataforma permite que qualquer um registre denúncias de forma segura e anônima, 
                             de acordo com a Lei de Proteção ao Denunciante de Angola (Lei nº 10/21 de 13 de Abril).
+                            Denuncias 
                         </p>
                         <p>
                             Todas as denúncias são tratadas com confidencialidade e encaminhadas aos órgãos competentes.
@@ -153,7 +154,6 @@
         </div>
     </div>
 
-    <!-- Footer com design original -->
     <footer class="footer mt-5">
         <div class="container">
             <div class="row">
@@ -165,7 +165,7 @@
                     <p class="mb-3">Sistema oficial de denúncias do ######. Garantindo transparência e proteção aos cidadãos.</p>
                     <div class="social-links">
                         <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="X/Twitter"><i class="fab fa-twitter"></i></a>
                         <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
                         <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
                     </div>
@@ -174,9 +174,8 @@
                 <div class="col-md-3 mb-4">
                     <h5>Links Rápidos</h5>
                     <ul>
-                        <li><a href="#"><i class="fas fa-arrow-right me-2"></i>Fazer Denúncia</a></li>
-                        <li><a href="#"><i class="fas fa-arrow-right me-2"></i>Acompanhar Denúncia</a></li>
-                        <li><a href="#"><i class="fas fa-arrow-right me-2"></i>Estatísticas</a></li>
+                        <li><a href="/criar-denuncia.php"><i class="fas fa-arrow-right me-2"></i>Fazer Denúncia</a></li>
+                        <li><a href="/ver-denuncia.php"><i class="fas fa-arrow-right me-2"></i>Acompanhar Denúncia</a></li
                         <li><a href="#"><i class="fas fa-arrow-right me-2"></i>Perguntas Frequentes</a></li>
                     </ul>
                 </div>
@@ -197,7 +196,7 @@
                         <li><i class="fas fa-phone me-2"></i> +244 925 818 068</li>
                         <li><i class="fas fa-envelope me-2"></i> dibanziluajunior@gmail.com</li>
                         <li><i class="fas fa-map-marker-alt me-2"></i> Luanda, Angola</li>
-                        <li><i class="fas fa-clock me-2"></i> Seg-Sex: 24h</li>
+                        <li><i class="fas fa-clock me-2"></i> Seg-Sex: Por definir</li>
                     </ul>
                     <span class="badge-angola">Sistema Seguro</span>
                 </div>

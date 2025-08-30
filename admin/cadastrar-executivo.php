@@ -2,7 +2,7 @@
 require_once '../includes/config.php';
 require_once '../includes/functions.php';
 
-// Apenas superadmins podem acessar
+// Estabelecendo que apenas superadmins podem acessar
 if (!isSuperAdmin()) {
     $_SESSION['flash_message'] = "Apenas superadmins podem cadastrar executivos.";
     $_SESSION['flash_type'] = "danger";
@@ -28,7 +28,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 } elseif (strlen($senha) < 6) {
         $erro = 'A senha deve ter pelo menos 6 caracteres.';
 } else {
-        // Verificar se o e-mail já existe
+        // Verificar se o e-mail já existe, para evitar dubplicidade
         $stmt = $pdo->prepare("SELECT id FROM executivos WHERE email =?");
         $stmt->execute([$email]);
 

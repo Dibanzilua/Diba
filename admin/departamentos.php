@@ -13,6 +13,7 @@ $mensagem = '';
 $erro = '';
 
 // Criar novo departamento
+// Departamento pode ser também outras unidades da mesma instituição
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['criar'])) {
     $nome = trim($_POST['nome']);
     $descricao = trim($_POST['descricao']);

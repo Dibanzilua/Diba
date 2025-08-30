@@ -53,7 +53,7 @@ $stmt->execute([$denuncia['id'], $ip]);
 $resultado = $stmt->fetch(PDO::FETCH_ASSOC);
 $jaApoiou = ($resultado['ja_apoiou'] ?? 0) > 0;
 
-// Processar apoio via AJAX - DEVE VIR ANTES DE QUALQUER SAÍDA HTML
+// Processar apoio via AJAX
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // Verificar se é uma ação de apoio
     if (isset($_POST['acao']) && $_POST['acao'] == 'apoio') {
